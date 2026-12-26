@@ -1,3 +1,9 @@
+
+<img width="1912" height="906" alt="Screenshot 2026-12-26 211824" src="https://github.com/user-attachments/assets/9a6e6201-9ade-4672-a93a-10d7308feb70" />
+
+
+
+
 # Parser & Normalizer Pipeline
 
 A modular data-ingestion pipeline that follows `parser-&-normalizer-pipeline-project-context.md`:

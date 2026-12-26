@@ -1,0 +1,240 @@
+{
+  "source_file": "data\\raw\\project.json",
+  "parse_backend": "builtin",
+  "clean_report": {
+    "input": 12,
+    "dropped_category": 0,
+    "dropped_short": 0,
+    "dropped_duplicate": 0,
+    "dropped_empty": 0,
+    "output": 12,
+    "removed_total": 0
+  },
+  "elements": [
+    {
+      "element_id": "42b9634dc98b6266",
+      "category": "Title",
+      "text": "JSON: project",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json"
+      }
+    },
+    {
+      "element_id": "d934350a55241c82",
+      "category": "ListItem",
+      "text": "project: Project Apollo",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "project"
+      }
+    },
+    {
+      "element_id": "91446086fe710c87",
+      "category": "ListItem",
+      "text": "domain: warehouse automation",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "domain"
+      }
+    },
+    {
+      "element_id": "6e97065796479432",
+      "category": "ListItem",
+      "text": "budget.amount: 125000",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "budget.amount"
+      }
+    },
+    {
+      "element_id": "f2685c0c6beb5d29",
+      "category": "ListItem",
+      "text": "budget.currency: USD",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "budget.currency"
+      }
+    },
+    {
+      "element_id": "59da9058fa660084",
+      "category": "ListItem",
+      "text": "budget.quarter: Q3 2026",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "budget.quarter"
+      }
+    },
+    {
+      "element_id": "74d294981b4484a3",
+      "category": "ListItem",
+      "text": "deadline: 2026-09-30",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "deadline"
+      }
+    },
+    {
+      "element_id": "7a776222e5fc894b",
+      "category": "ListItem",
+      "text": "owner: apsara@example.com",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "owner"
+      }
+    },
+    {
+      "element_id": "a0fb124719df2eea",
+      "category": "ListItem",
+      "text": "milestones[0]: requirements",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "milestones[0]"
+      }
+    },
+    {
+      "element_id": "a92e19be1be3d2dd",
+      "category": "ListItem",
+      "text": "milestones[1]: pilot rollout",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "milestones[1]"
+      }
+    },
+    {
+      "element_id": "5d92db16279b607f",
+      "category": "ListItem",
+      "text": "milestones[2]: full deployment",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "milestones[2]"
+      }
+    },
+    {
+      "element_id": "f82aeca94878ce4b",
+      "category": "ListItem",
+      "text": "notes: Pilot deployment in the Singapore warehouse cut picking errors by 22 percent.",
+      "metadata": {
+        "source_file": "data\\raw\\project.json",
+        "filename": "project.json",
+        "filetype": "json",
+        "json_path": "notes"
+      }
+    }
+  ],
+  "records": [
+    {
+      "record_id": "52375d379feebd9d",
+      "doc_id": "6723fd44a8e32c15",
+      "source_file": "data\\raw\\project.json",
+      "data": {
+        "title": "project.json",
+        "record_type": "document",
+        "summary": "project: Project Apollo domain: warehouse automation budget.amount: 125000 budget.currency: USD budget.quarter: Q3 2026 deadline: 2026-09-30 owner: apsara@example.com milestones[0]: requirements",
+        "fields": {
+          "json": "project",
+          "project": "Project Apollo",
+          "domain": "warehouse automation",
+          "budget.amount": 125000,
+          "budget.currency": "USD",
+          "budget.quarter": "Q3 2026",
+          "deadline": "2026-09-30",
+          "owner": "apsara@example.com",
+          "notes": "Pilot deployment in the Singapore warehouse cut picking errors by 22 percent."
+        },
+        "entities": {
+          "emails": [
+            "apsara@example.com"
+          ],
+          "urls": [],
+          "dates": [
+            "2026-09-30"
+          ],
+          "amounts": []
+        },
+        "source": {
+          "file": "data\\raw\\project.json",
+          "pages": [],
+          "schema": "generic_document"
+        }
+      },
+      "provenance": {
+        "source_file": "data\\raw\\project.json",
+        "element_ids": [
+          "42b9634dc98b6266",
+          "d934350a55241c82",
+          "91446086fe710c87",
+          "6e97065796479432",
+          "f2685c0c6beb5d29",
+          "59da9058fa660084",
+          "74d294981b4484a3",
+          "7a776222e5fc894b",
+          "a0fb124719df2eea",
+          "a92e19be1be3d2dd",
+          "5d92db16279b607f",
+          "f82aeca94878ce4b"
+        ],
+        "page_numbers": [],
+        "categories": [
+          "ListItem",
+          "Title"
+        ],
+        "normalizer": "rules (llm failed)"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "76afd580a23d3689",
+      "doc_id": "6723fd44a8e32c15",
+      "source_file": "data\\raw\\project.json",
+      "title": "JSON: project",
+      "text": "project: Project Apollo\n\ndomain: warehouse automation\n\nbudget.amount: 125000\n\nbudget.currency: USD\n\nbudget.quarter: Q3 2026\n\ndeadline: 2026-09-30\n\nowner: apsara@example.com\n\nmilestones[0]: requirements\n\nmilestones[1]: pilot rollout\n\nmilestones[2]: full deployment\n\nnotes: Pilot deployment in the Singapore warehouse cut picking errors by 22 percent.",
+      "metadata": {
+        "element_ids": [
+          "d934350a55241c82",
+          "91446086fe710c87",
+          "6e97065796479432",
+          "f2685c0c6beb5d29",
+          "59da9058fa660084",
+          "74d294981b4484a3",
+          "7a776222e5fc894b",
+          "a0fb124719df2eea",
+          "a92e19be1be3d2dd",
+          "5d92db16279b607f",
+          "f82aeca94878ce4b"
+        ],
+        "categories": [
+          "ListItem"
+        ],
+        "page_numbers": [],
+        "source_files": [
+          "data\\raw\\project.json"
+        ],
+        "char_count": 349
+      }
+    }
+  ]
+}

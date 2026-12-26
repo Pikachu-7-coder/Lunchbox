@@ -1,0 +1,116 @@
+{
+  "source_file": "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md",
+  "parse_backend": "builtin",
+  "clean_report": {
+    "input": 3,
+    "dropped_category": 0,
+    "dropped_short": 0,
+    "dropped_duplicate": 0,
+    "dropped_empty": 0,
+    "output": 3,
+    "removed_total": 0
+  },
+  "elements": [
+    {
+      "element_id": "42c4eac6b348c801",
+      "category": "Title",
+      "text": "Document: smoke",
+      "metadata": {
+        "source_file": "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md",
+        "filename": "smoke.md",
+        "filetype": "md"
+      }
+    },
+    {
+      "element_id": "640315b713907eda",
+      "category": "Title",
+      "text": "Smoke Invoice",
+      "metadata": {
+        "source_file": "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md",
+        "filename": "smoke.md",
+        "filetype": "md"
+      }
+    },
+    {
+      "element_id": "33754ede79014b9d",
+      "category": "NarrativeText",
+      "text": "Invoice Number: S-1 Total: 42.00 USD Email: a@example.com",
+      "metadata": {
+        "source_file": "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md",
+        "filename": "smoke.md",
+        "filetype": "md"
+      }
+    }
+  ],
+  "records": [
+    {
+      "record_id": "bc9e5c5d94891cbc",
+      "doc_id": "d423c50722043824",
+      "source_file": "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md",
+      "data": {
+        "title": "Invoice S-1",
+        "record_type": "document",
+        "summary": "Invoice document containing total amount and contact email.",
+        "fields": {
+          "document": "smoke",
+          "invoice number": "S-1 Total: 42.00 USD Email: a@example.com",
+          "invoice_number": "S-1",
+          "total_amount": "42.00 USD"
+        },
+        "entities": {
+          "emails": [
+            "a@example.com"
+          ],
+          "urls": [],
+          "dates": [],
+          "amounts": [
+            "42.00 USD"
+          ]
+        },
+        "source": {
+          "file": "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md",
+          "pages": [],
+          "schema": "generic_document"
+        }
+      },
+      "provenance": {
+        "source_file": "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md",
+        "element_ids": [
+          "42c4eac6b348c801",
+          "640315b713907eda",
+          "33754ede79014b9d"
+        ],
+        "page_numbers": [],
+        "categories": [
+          "NarrativeText",
+          "Title"
+        ],
+        "normalizer": "rules+llm",
+        "normalize_model": "qwen/qwen3.5-9b"
+      },
+      "confidence": 0.85
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "621cc3ecc1ccadec",
+      "doc_id": "d423c50722043824",
+      "source_file": "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md",
+      "title": "Smoke Invoice",
+      "text": "Invoice Number: S-1 Total: 42.00 USD Email: a@example.com",
+      "metadata": {
+        "element_ids": [
+          "33754ede79014b9d"
+        ],
+        "categories": [
+          "NarrativeText"
+        ],
+        "page_numbers": [],
+        "source_files": [
+          "C:\\Users\\ABC\\parser-normalizer-pipeline\\scripts\\_smoke_work\\raw\\smoke.md"
+        ],
+        "char_count": 57
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "source_file": "data\\raw\\remote_work_handbook.docx",
+  "parse_backend": "builtin",
+  "clean_report": {
+    "input": 5,
+    "dropped_category": 0,
+    "dropped_short": 0,
+    "dropped_duplicate": 0,
+    "dropped_empty": 0,
+    "output": 5,
+    "removed_total": 0
+  },
+  "elements": [
+    {
+      "element_id": "415a392a3955e350",
+      "category": "NarrativeText",
+      "text": "Employee Remote Work Handbook",
+      "metadata": {
+        "source_file": "data\\raw\\remote_work_handbook.docx",
+        "filename": "remote_work_handbook.docx",
+        "filetype": "docx"
+      }
+    },
+    {
+      "element_id": "aae010e966e374eb",
+      "category": "NarrativeText",
+      "text": "Employees may work remotely up to three days per week after 90 days.",
+      "metadata": {
+        "source_file": "data\\raw\\remote_work_handbook.docx",
+        "filename": "remote_work_handbook.docx",
+        "filetype": "docx"
+      }
+    },
+    {
+      "element_id": "00e70027883d6406",
+      "category": "NarrativeText",
+      "text": "A home office equipment stipend of 500 USD is available to all staff.",
+      "metadata": {
+        "source_file": "data\\raw\\remote_work_handbook.docx",
+        "filename": "remote_work_handbook.docx",
+        "filetype": "docx"
+      }
+    },
+    {
+      "element_id": "633419b543d73467",
+      "category": "NarrativeText",
+      "text": "Core collaboration hours are 10:00 to 16:00 local time.",
+      "metadata": {
+        "source_file": "data\\raw\\remote_work_handbook.docx",
+        "filename": "remote_work_handbook.docx",
+        "filetype": "docx"
+      }
+    },
+    {
+      "element_id": "e256c30d468b086d",
+      "category": "NarrativeText",
+      "text": "Manager approval is required for travel and conference attendance.",
+      "metadata": {
+        "source_file": "data\\raw\\remote_work_handbook.docx",
+        "filename": "remote_work_handbook.docx",
+        "filetype": "docx"
+      }
+    }
+  ],
+  "records": [
+    {
+      "record_id": "10d966f411b03876",
+      "doc_id": "7d6506b1f9624c72",
+      "source_file": "data\\raw\\remote_work_handbook.docx",
+      "data": {
+        "title": "remote_work_handbook.docx",
+        "record_type": "document",
+        "summary": "Employee Remote Work Handbook Employees may work remotely up to three days per week after 90 days. A home office equipment stipend of 500 USD is available to all staff. Core collaboration hours are 10:00 to 16:00 local time. Manager approval is required for travel and conference attendance.",
+        "fields": {
+          "core collaboration hours are 10": "00 to 16:00 local time."
+        },
+        "entities": {
+          "emails": [],
+          "urls": [],
+          "dates": [],
+          "amounts": [
+            "500 USD"
+          ]
+        },
+        "source": {
+          "file": "data\\raw\\remote_work_handbook.docx",
+          "pages": [],
+          "schema": "generic_document"
+        }
+      },
+      "provenance": {
+        "source_file": "data\\raw\\remote_work_handbook.docx",
+        "element_ids": [
+          "415a392a3955e350",
+          "aae010e966e374eb",
+          "00e70027883d6406",
+          "633419b543d73467",
+          "e256c30d468b086d"
+        ],
+        "page_numbers": [],
+        "categories": [
+          "NarrativeText"
+        ],
+        "normalizer": "rules (llm failed)"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "5e43953a0b38af7d",
+      "doc_id": "7d6506b1f9624c72",
+      "source_file": "data\\raw\\remote_work_handbook.docx",
+      "title": "Document",
+      "text": "Employee Remote Work Handbook\n\nEmployees may work remotely up to three days per week after 90 days.\n\nA home office equipment stipend of 500 USD is available to all staff.\n\nCore collaboration hours are 10:00 to 16:00 local time.\n\nManager approval is required for travel and conference attendance.",
+      "metadata": {
+        "element_ids": [
+          "415a392a3955e350",
+          "aae010e966e374eb",
+          "00e70027883d6406",
+          "633419b543d73467",
+          "e256c30d468b086d"
+        ],
+        "categories": [
+          "NarrativeText"
+        ],
+        "page_numbers": [],
+        "source_files": [
+          "data\\raw\\remote_work_handbook.docx"
+        ],
+        "char_count": 295
+      }
+    }
+  ]
+}

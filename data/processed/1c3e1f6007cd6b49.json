@@ -1,0 +1,146 @@
+{
+  "source_file": "data\\raw\\sample.md",
+  "parse_backend": "builtin",
+  "clean_report": {
+    "input": 6,
+    "dropped_category": 0,
+    "dropped_short": 1,
+    "dropped_duplicate": 0,
+    "dropped_empty": 0,
+    "output": 5,
+    "removed_total": 1
+  },
+  "elements": [
+    {
+      "element_id": "892cf8a5c446eda2",
+      "category": "Title",
+      "text": "Document: sample",
+      "metadata": {
+        "source_file": "data\\raw\\sample.md",
+        "filename": "sample.md",
+        "filetype": "md"
+      }
+    },
+    {
+      "element_id": "292fc2fb2b1dd5ef",
+      "category": "Title",
+      "text": "Sample Invoice",
+      "metadata": {
+        "source_file": "data\\raw\\sample.md",
+        "filename": "sample.md",
+        "filetype": "md"
+      }
+    },
+    {
+      "element_id": "5e8fe48a9d6bcfd7",
+      "category": "NarrativeText",
+      "text": "Invoice Number: INV-2026-0042 Date: 2026-12-01 Customer: Acme Corporation Email: billing@acme.example Total: 1250.00 USD",
+      "metadata": {
+        "source_file": "data\\raw\\sample.md",
+        "filename": "sample.md",
+        "filetype": "md"
+      }
+    },
+    {
+      "element_id": "4767b653433561ce",
+      "category": "NarrativeText",
+      "text": "- Widget A: 12 units at 25.00 USD - Widget B: 3 units at 150.00 USD",
+      "metadata": {
+        "source_file": "data\\raw\\sample.md",
+        "filename": "sample.md",
+        "filetype": "md"
+      }
+    },
+    {
+      "element_id": "67a9b9252be53aff",
+      "category": "ListItem",
+      "text": "Notes: Please pay within 30 days. Visit https://example.com/pay for details.",
+      "metadata": {
+        "source_file": "data\\raw\\sample.md",
+        "filename": "sample.md",
+        "filetype": "md"
+      }
+    }
+  ],
+  "records": [
+    {
+      "record_id": "da69127c4bc38b67",
+      "doc_id": "1c3e1f6007cd6b49",
+      "source_file": "data\\raw\\sample.md",
+      "data": {
+        "title": "Sample Invoice",
+        "record_type": "document",
+        "summary": "Invoice Number: INV-2026-0042 Date: 2026-12-01 Customer: Acme Corporation Email: billing@acme.example Total: 1250.00 USD - Widget A: 12 units at 25.00 USD - Widget B: 3 units at 150.00 USD Notes: Please pay within 30 days. Visit https://example.com/pay for details.",
+        "fields": {
+          "document": "sample",
+          "invoice number": "INV-2026-0042 Date: 2026-12-01 Customer: Acme Corporation Email: billing@acme.example Total: 1250.00 USD",
+          "notes": "Please pay within 30 days. Visit https://example.com/pay for details."
+        },
+        "entities": {
+          "emails": [
+            "billing@acme.example"
+          ],
+          "urls": [
+            "https://example.com/pay"
+          ],
+          "dates": [
+            "2026-12-01"
+          ],
+          "amounts": [
+            "1250.00 USD",
+            "150.00 USD",
+            "25.00 USD"
+          ]
+        },
+        "source": {
+          "file": "data\\raw\\sample.md",
+          "pages": [],
+          "schema": "generic_document"
+        }
+      },
+      "provenance": {
+        "source_file": "data\\raw\\sample.md",
+        "element_ids": [
+          "892cf8a5c446eda2",
+          "292fc2fb2b1dd5ef",
+          "5e8fe48a9d6bcfd7",
+          "4767b653433561ce",
+          "67a9b9252be53aff"
+        ],
+        "page_numbers": [],
+        "categories": [
+          "ListItem",
+          "NarrativeText",
+          "Title"
+        ],
+        "normalizer": "rules (llm failed)"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "3ac98b8f41846e82",
+      "doc_id": "1c3e1f6007cd6b49",
+      "source_file": "data\\raw\\sample.md",
+      "title": "Sample Invoice",
+      "text": "Invoice Number: INV-2026-0042 Date: 2026-12-01 Customer: Acme Corporation Email: billing@acme.example Total: 1250.00 USD\n\n- Widget A: 12 units at 25.00 USD - Widget B: 3 units at 150.00 USD\n\nNotes: Please pay within 30 days. Visit https://example.com/pay for details.",
+      "metadata": {
+        "element_ids": [
+          "5e8fe48a9d6bcfd7",
+          "4767b653433561ce",
+          "67a9b9252be53aff"
+        ],
+        "categories": [
+          "ListItem",
+          "NarrativeText"
+        ],
+        "page_numbers": [],
+        "source_files": [
+          "data\\raw\\sample.md"
+        ],
+        "char_count": 267
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "source_file": "data\\raw\\acknowledgement.pdf",
+  "parse_backend": "builtin",
+  "clean_report": {
+    "input": 1,
+    "dropped_category": 0,
+    "dropped_short": 0,
+    "dropped_duplicate": 0,
+    "dropped_empty": 0,
+    "output": 1,
+    "removed_total": 0
+  },
+  "elements": [
+    {
+      "element_id": "2f79fb881ddd7960",
+      "category": "NarrativeText",
+      "text": "Aadhaar Number : XXXXXXXX0796 SRN (Service Request Number) : S1351150718910 Amount Paid : INR 75.00 Payment Date : 18-11-2026 11:39:48 Request Type : S/O Laxmi Narayan Jain 1191 sirsath ki goth near hanuman mandir bala bai ka bazar huzrat pul Gird Lashkar Gwalior Madhya Pradesh 474001 31 jain oil meel Bhatele wali gali Kot ka kuaa Gohad Gohad Bhind Madhya Pradesh 477116 S/O ल\u0002मी नारायण जैन 1191 ￭सरसठ क\u0010 गोठ िनयर हनुमान मंिदर बाला बाई का बाज़ार हुज़रात पुल िगद Lashkar वा लयर म!य \"देश 474001 31 जैन ओइल मील भटेले वाली गली कोट का कु आ गोहद गोहद ￮भड म!य \"देश 477116 Existing GSTIN/UIN: 07AAAGU0182Q1ZS ADDRESS UPDATE Acknowledgement Slip - Online Demographics Update Update Request Details Corrected/Changed to Received Rs 75.00 (including GST) towards update of demographics data through online mAadhaar/myAadhaar/Aadhaar app Payment Instrument. Keep your Aadhaar always updated for enhanced 'ease of living'. If your Aadhaar was issued more than 10 years back and has not since been updated, it is highly recommended that the supporting documents (POI/POA) are updated for continued accuracy of demographic information. Electronically Generated, does not require Signature.",
+      "metadata": {
+        "source_file": "data\\raw\\acknowledgement.pdf",
+        "filename": "acknowledgement.pdf",
+        "filetype": "pdf",
+        "page_number": 1
+      }
+    }
+  ],
+  "records": [
+    {
+      "record_id": "602efdbe48636bd0",
+      "doc_id": "24f6d4520931acf9",
+      "source_file": "data\\raw\\acknowledgement.pdf",
+      "data": {
+        "title": "acknowledgement.pdf",
+        "record_type": "document",
+        "summary": "Aadhaar Number : XXXXXXXX0796 SRN (Service Request Number) : S1351150718910 Amount Paid : INR 75.00 Payment Date : 18-11-2026 11:39:48 Request Type : S/O Laxmi Narayan Jain 1191 sirsath ki goth near hanuman mandir bala bai ka bazar huzrat pul Gird Lashkar Gwalior Madhya Pradesh 474001 31 jain oil meel Bhatele wali gali Kot ka kuaa Gohad Gohad Bhind Madhya Pradesh 477116 S/O ल\u0002मी नारायण जैन 1191 ￭सरसठ क\u0010 गोठ िनयर हनुमान मंिदर बाला बाई का बाज़ार हुज़रात पुल िगद Lashkar वा लयर म!य \"देश 474001 31 जैन ओइल मील भटेले वाली गली कोट का कु आ गोहद गोहद ￮भड म!य \"देश 477116 Existing GSTIN/UIN: 07AAAGU0182Q1Z...",
+        "fields": {
+          "aadhaar number": "XXXXXXXX0796 SRN (Service Request Number) : S1351150718910 Amount Paid : INR 75.00 Payment Date : 18-11-2026 11:39:48 Request Type : S/O Laxmi Narayan Jain 1191 sirsath ki goth near hanuman mandir bala bai ka bazar huzrat pul Gird Lashkar Gwalior Madhya Pradesh 474001 31 jain oil meel Bhatele wali gali Kot ka kuaa Gohad Gohad Bhind Madhya Pradesh 477116 S/O ल\u0002मी नारायण जैन 1191 ￭सरसठ क\u0010 गोठ िनयर हनुमान मंिदर बाला बाई का बाज़ार हुज़रात पुल िगद Lashkar वा लयर म!य \"देश 474001 31 जैन ओइल मील भटेले वाली गली कोट का कु आ गोहद गोहद ￮भड म!य \"देश 477116 Existing GSTIN/UIN: 07AAAGU0182Q1ZS ADDRESS UPDATE Acknowledgement Slip - Online Demographics Update Update Request Details Corrected/Changed to Received Rs 75.00 (including GST) towards update of demographics data through online mAadhaar/myAadhaar/Aadhaar app Payment Instrument. Keep your Aadhaar always updated for enhanced 'ease of living'. If your Aadhaar was issued more than 10 years back and has not since been updated, it is highly recommended that the supporting documents (POI/POA) are updated for continued accuracy of demographic information. Electronically Generated, does not require Signature."
+        },
+        "entities": {
+          "emails": [],
+          "urls": [],
+          "dates": [
+            "18-11-2026"
+          ],
+          "amounts": []
+        },
+        "source": {
+          "file": "data\\raw\\acknowledgement.pdf",
+          "pages": [
+            1
+          ],
+          "schema": "generic_document"
+        }
+      },
+      "provenance": {
+        "source_file": "data\\raw\\acknowledgement.pdf",
+        "element_ids": [
+          "2f79fb881ddd7960"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "categories": [
+          "NarrativeText"
+        ],
+        "normalizer": "rules (llm failed)"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "d60f3355381859b8",
+      "doc_id": "24f6d4520931acf9",
+      "source_file": "data\\raw\\acknowledgement.pdf",
+      "title": "Document",
+      "text": "Aadhaar Number : XXXXXXXX0796 SRN (Service Request Number) : S1351150718910 Amount Paid : INR 75.00 Payment Date : 18-11-2026 11:39:48 Request Type : S/O Laxmi Narayan Jain 1191 sirsath ki goth near hanuman mandir bala bai ka bazar huzrat pul Gird Lashkar Gwalior Madhya Pradesh 474001 31 jain oil meel Bhatele wali gali Kot ka kuaa Gohad Gohad Bhind Madhya Pradesh 477116 S/O ल\u0002मी नारायण जैन 1191 ￭सरसठ क\u0010 गोठ िनयर हनुमान मंिदर बाला बाई का बाज़ार हुज़रात पुल िगद Lashkar वा लयर म!य \"देश 474001 31 जैन ओइल मील भटेले वाली गली कोट का कु आ गोहद गोहद ￮भड म!य \"देश 477116 Existing GSTIN/UIN: 07AAAGU0182Q1ZS ADDRESS UPDATE Acknowledgement Slip - Online Demographics Update Update Request Details Corrected/Changed to Received Rs 75.00 (including GST) towards update of demographics data through online mAadhaar/myAadhaar/Aadhaar app Payment Instrument. Keep your Aadhaar always updated for enhanced 'ease of living'. If your Aadhaar was issued more than 10 years back and has not since been updated, it is highly recommended that the supporting documents (POI/POA) are updated for continued accuracy of demographic information. Electronically Generated, does not require Signature.",
+      "metadata": {
+        "element_ids": [
+          "2f79fb881ddd7960"
+        ],
+        "categories": [
+          "NarrativeText"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_files": [
+          "data\\raw\\acknowledgement.pdf"
+        ],
+        "char_count": 1174
+      }
+    }
+  ]
+}

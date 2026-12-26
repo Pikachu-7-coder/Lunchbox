@@ -1,0 +1,124 @@
+{
+  "source_file": "data\\raw\\revenue_chart.png",
+  "parse_backend": "builtin",
+  "clean_report": {
+    "input": 3,
+    "dropped_category": 0,
+    "dropped_short": 0,
+    "dropped_duplicate": 0,
+    "dropped_empty": 0,
+    "output": 3,
+    "removed_total": 0
+  },
+  "elements": [
+    {
+      "element_id": "98c9780b0fbb6aee",
+      "category": "Title",
+      "text": "Image: revenue_chart",
+      "metadata": {
+        "source_file": "data\\raw\\revenue_chart.png",
+        "filename": "revenue_chart.png",
+        "filetype": "png"
+      }
+    },
+    {
+      "element_id": "596201df4c78ba87",
+      "category": "Image",
+      "text": "Quarterly Revenue Report 2026. Total revenue 2.4 million USD. Asia Pacific region grew 18 percent. Top product is Cloud Storage. Customer retention reached 94 percent.",
+      "metadata": {
+        "source_file": "data\\raw\\revenue_chart.png",
+        "filename": "revenue_chart.png",
+        "filetype": "png",
+        "image_size": [
+          900,
+          260
+        ],
+        "image_format": "PNG",
+        "image_mode": "RGB"
+      }
+    },
+    {
+      "element_id": "2d6fa38580134f3c",
+      "category": "Image",
+      "text": "Vision extraction unavailable: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797206400000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for t",
+      "metadata": {
+        "source_file": "data\\raw\\revenue_chart.png",
+        "filename": "revenue_chart.png",
+        "filetype": "png",
+        "image_size": [
+          900,
+          260
+        ],
+        "image_format": "PNG",
+        "image_mode": "RGB"
+      }
+    }
+  ],
+  "records": [
+    {
+      "record_id": "314433a0a478c324",
+      "doc_id": "b73324855d546552",
+      "source_file": "data\\raw\\revenue_chart.png",
+      "data": {
+        "title": "Image: revenue_chart",
+        "record_type": "document",
+        "summary": "",
+        "fields": {
+          "image": "revenue_chart",
+          "vision extraction unavailable": "HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797206400000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for t"
+        },
+        "entities": {
+          "emails": [],
+          "urls": [
+            "https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit"
+          ],
+          "dates": [],
+          "amounts": []
+        },
+        "source": {
+          "file": "data\\raw\\revenue_chart.png",
+          "pages": [],
+          "schema": "generic_document"
+        }
+      },
+      "provenance": {
+        "source_file": "data\\raw\\revenue_chart.png",
+        "element_ids": [
+          "98c9780b0fbb6aee",
+          "596201df4c78ba87",
+          "2d6fa38580134f3c"
+        ],
+        "page_numbers": [],
+        "categories": [
+          "Image",
+          "Title"
+        ],
+        "normalizer": "rules (llm failed)"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "7aaf645f5d3deb2f",
+      "doc_id": "b73324855d546552",
+      "source_file": "data\\raw\\revenue_chart.png",
+      "title": "Image: revenue_chart",
+      "text": "Quarterly Revenue Report 2026. Total revenue 2.4 million USD. Asia Pacific region grew 18 percent. Top product is Cloud Storage. Customer retention reached 94 percent.\n\nVision extraction unavailable: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1797206400000\"},\"limit_source\":\"openrouter_free_tier_daily\",\"remedy_hint\":\"Wait for t",
+      "metadata": {
+        "element_ids": [
+          "596201df4c78ba87",
+          "2d6fa38580134f3c"
+        ],
+        "categories": [
+          "Image"
+        ],
+        "page_numbers": [],
+        "source_files": [
+          "data\\raw\\revenue_chart.png"
+        ],
+        "char_count": 610
+      }
+    }
+  ]
+}

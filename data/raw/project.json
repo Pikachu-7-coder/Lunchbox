@@ -1,0 +1,17 @@
+{
+  "project": "Project Apollo",
+  "domain": "warehouse automation",
+  "budget": {
+    "amount": 125000,
+    "currency": "USD",
+    "quarter": "Q3 2026"
+  },
+  "deadline": "2026-09-30",
+  "owner": "apsara@example.com",
+  "milestones": [
+    "requirements",
+    "pilot rollout",
+    "full deployment"
+  ],
+  "notes": "Pilot deployment in the Singapore warehouse cut picking errors by 22 percent."
+}

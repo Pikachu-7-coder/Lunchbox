@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parser-normalizer-pipeline"
+version = "0.1.0"
+description = "Parse any file, clean and normalize it, chunk, embed, store, and query with Qwen"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=5.0", "python-docx>=1.1"]
+unstructured = ["unstructured[pdf]>=0.16"]
+embeddings = ["sentence-transformers>=3.0"]
+postgres = ["psycopg[binary]>=3.1"]
+dev = ["pytest>=8.0", "jsonschema>=4.20", "python-dotenv>=1.0"]
+
+[project.scripts]
+pipeline = "pipeline.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

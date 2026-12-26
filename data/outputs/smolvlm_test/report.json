@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-15T23:31:35",
+  "provider": "SmolVLM (local, offline)",
+  "engine": {
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "quantized": false,
+    "precision": "fp32",
+    "threads": 4,
+    "max_side": 2200,
+    "min_side": 1800,
+    "max_new_tokens": 512,
+    "loaded": true,
+    "load_seconds": 7.3,
+    "last_inference_seconds": 30.39,
+    "note": null
+  },
+  "average_word_recall_percent": 100.0,
+  "process_rss_mb_before_load": 172.7,
+  "process_rss_mb_after": 2715.0,
+  "vault": "C:\\Users\\ABC\\parser-normalizer-pipeline\\data\\outputs\\smolvlm_test\\test_vault.sqlite3",
+  "cases": [
+    {
+      "case": "Clean image",
+      "file": "invoice_test.png",
+      "type": "image",
+      "seconds": 20.71,
+      "word_recall_percent": 100.0,
+      "ocr_text": "INVOICE 2026-07-15 Vendor: Acme Supplies Ltd Total amount: 1250.00 USD GSTIN: 27AAPFU0939F1ZV Contact: billing@acme.example",
+      "normalized": {
+        "title": "INVOICE 2026-07-15 Vendor: Acme Supplies Ltd Total amount: 1250.00 USD GSTIN: 27AAPFU0939F1ZV Contact: billing@acme.exam",
+        "category": "Invoice",
+        "date": "2026-07-15",
+        "entities": [
+          "billing@acme.example",
+          "2026-07-15"
+        ],
+        "key_metrics": {},
+        "action_items": [],
+        "summary": "INVOICE 2026-07-15 Vendor: Acme Supplies Ltd Total amount: 1250.00 USD GSTIN: 27AAPFU0939F1ZV Contact: billing@acme.example",
+        "source_file": "invoice_test.png",
+        "engine": "smolvlm-local-rules"
+      },
+      "embedding_dim": 256
+    },
+    {
+      "case": "Scanned PDF",
+      "file": "scanned_invoice.pdf",
+      "type": "scanned_pdf",
+      "seconds": 17.99,
+      "word_recall_percent": 100.0,
+      "ocr_text": "INVOICE 2026-07-15 Vendor: Acme Supplies Ltd Total amount: 1250.00 USD GSTIN: 27AAPFU0939F1ZV Contact: billing@acme.example",
+      "normalized": {
+        "title": "INVOICE 2026-07-15 Vendor: Acme Supplies Ltd Total amount: 1250.00 USD GSTIN: 27AAPFU0939F1ZV Contact: billing@acme.exam",
+        "category": "Invoice",
+        "date": "2026-07-15",
+        "entities": [
+          "billing@acme.example",
+          "2026-07-15"
+        ],
+        "key_metrics": {},
+        "action_items": [],
+        "summary": "INVOICE 2026-07-15 Vendor: Acme Supplies Ltd Total amount: 1250.00 USD GSTIN: 27AAPFU0939F1ZV Contact: billing@acme.example",
+        "source_file": "scanned_invoice.pdf",
+        "engine": "smolvlm-local-rules"
+      },
+      "embedding_dim": 256
+    },
+    {
+      "case": "Project sample",
+      "file": "revenue_chart.png",
+      "type": "image",
+      "seconds": 30.44,
+      "word_recall_percent": 100.0,
+      "ocr_text": "Quarterly Revenue Report 2026\n\nRevenue\n\n2.4 million USD\n\nAsia Pacific growth\n\n18 percent\n\nTop product Cloud Storage\n\n94 percent\n\nRetention\n\n94 percent",
+      "normalized": {
+        "title": "Quarterly Revenue Report 2026",
+        "category": "Report",
+        "date": "",
+        "entities": [],
+        "key_metrics": {},
+        "action_items": [],
+        "summary": "Quarterly Revenue Report 2026 Revenue 2.4 million USD Asia Pacific growth 18 percent Top product Cloud Storage 94 percent Retention 94 percent",
+        "source_file": "revenue_chart.png",
+        "engine": "smolvlm-local-rules"
+      },
+      "embedding_dim": 256
+    },
+    {
+      "case": "JSON",
+      "file": "project.json",
+      "type": "json",
+      "normalized": {
+        "title": "Project Apollo",
+        "category": "Document",
+        "date": "2026-09-30",
+        "entities": [
+          "apsara@example.com",
+          "2026-09-30"
+        ],
+        "key_metrics": {},
+        "action_items": [],
+        "summary": "{ \"project\": \"Project Apollo\", \"domain\": \"warehouse automation\", \"budget\": { \"amount\": 125000, \"currency\": \"USD\", \"quarter\": \"Q3 2026\" }, \"deadline\": \"2026-09-30\", \"owner\": \"apsara@example.com\", \"milestones\": [ \"requirements\", \"pilot rollout\", \"full deployment\" ], \"notes\": \"Pilot deployment in the S",
+        "source_file": "project.json",
+        "engine": "smolvlm-local-rules"
+      }
+    },
+    {
+      "case": "TEXT",
+      "file": "sample.md",
+      "type": "text",
+      "normalized": {
+        "title": "# Sample Invoice",
+        "category": "Invoice",
+        "date": "2026-12-01",
+        "entities": [
+          "billing@acme.example",
+          "https://example.com/pay",
+          "2026-0042",
+          "2026-12-01"
+        ],
+        "key_metrics": {
+          "Total": "1250.00 USD"
+        },
+        "action_items": [
+          "Widget A: 12 units at 25.00 USD",
+          "Widget B: 3 units at 150.00 USD"
+        ],
+        "summary": "# Sample Invoice Invoice Number: INV-2026-0042 Date: 2026-12-01 Customer: Acme Corporation Email: billing@acme.example Total: 1250.00 USD ## Line items - Widget A: 12 units at 25.00 USD - Widget B: 3 units at 150.00 USD Notes: Please pay within 30 days. Visit https://example.com/pay for details.",
+        "source_file": "sample.md",
+        "engine": "smolvlm-local-rules"
+      }
+    }
+  ]
+}

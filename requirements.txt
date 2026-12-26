@@ -1,0 +1,20 @@
+# Core pipeline: NO required packages (Python 3.10+ standard library only).
+# All lines below are optional extras. Uncomment what you need, then run:
+#   pip install -r requirements.txt
+
+# Phase 1: richer parsing (PDF layout, scans, DOCX, emails)
+# unstructured[pdf]>=0.16        # heavy; hi_res needs ML/OCR models
+pypdf>=5.0
+python-docx>=1.1
+
+# Phase 4/5: free local embeddings (recommended for real semantic search)
+sentence-transformers>=3.0
+
+# Stage 5: PostgreSQL + pgvector backend (alternative to default SQLite)
+# psycopg[binary]>=3.1
+
+# Phase 3: schema validation (optional; built-in validator works without it)
+jsonschema>=4.20
+
+# Development
+pytest>=8.0

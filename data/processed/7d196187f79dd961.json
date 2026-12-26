@@ -1,0 +1,98 @@
+{
+  "source_file": "C:\\Users\\ABC\\Downloads\\Resume.pdf",
+  "parse_backend": "builtin",
+  "clean_report": {
+    "input": 1,
+    "dropped_category": 0,
+    "dropped_short": 0,
+    "dropped_duplicate": 0,
+    "dropped_empty": 0,
+    "output": 1,
+    "removed_total": 0
+  },
+  "elements": [
+    {
+      "element_id": "4ed9f0251dc7b884",
+      "category": "NarrativeText",
+      "text": "Priyanshu Jain GAME DEVELOPER Aspiring Game Developer specializing in Unity, with a passion for creating immersive gaming experiences. Enthusiastic about AI and robotics, developing intelligent robotic solutions that solve real-world problems. Priyanshujain242004@gmail.com +918109989621 Linkedin EXPERIENCE Mar 2024-current Research and Development AI Robot The Innovation of Robot The Robot is fully automated to spray pesticide and fertilizer The Robot use AI model to detect which plant need pesticide and fertilizer In this we mount a camera to get the view of the plant which need help and spray pesticide and fertilizer from Tank Jan 2025-Apr2025 Jun 2025-Oct 2025 Game Development JOUTOUNAR It is a Game Designed with my team, it is a 2D game that represent the Norse mythology ANORA It is a Game Designed with my team, It is 3D maze runner and puzzle game JAN 2024-JUL2024 APP Development It is a App based on IOT server to work It is for green house to make thing automated and easy to control It is to measure Temperature ,Humidity, Wind Flow and Water in soil EDUCATION 2023-2027 Bachelor of Technology VIT Bhopal University SKILLS Problem Solving Familiar with Unity Game Engine App Development IOT Integration in App AI Integrated Robot for irrigation INTERESTS Playing Game Curious about new Game mechanics and AI",
+      "metadata": {
+        "source_file": "C:\\Users\\ABC\\Downloads\\Resume.pdf",
+        "filename": "Resume.pdf",
+        "filetype": "pdf",
+        "page_number": 1
+      }
+    }
+  ],
+  "records": [
+    {
+      "record_id": "707c54d251410ff4",
+      "doc_id": "7d196187f79dd961",
+      "source_file": "C:\\Users\\ABC\\Downloads\\Resume.pdf",
+      "data": {
+        "title": "Resume.pdf",
+        "record_type": "document",
+        "summary": "Priyanshu Jain GAME DEVELOPER Aspiring Game Developer specializing in Unity, with a passion for creating immersive gaming experiences. Enthusiastic about AI and robotics, developing intelligent robotic solutions that solve real-world problems. Priyanshujain242004@gmail.com +918109989621 Linkedin EXPERIENCE Mar 2024-current Research and Development AI Robot The Innovation of Robot The Robot is fully automated to spray pesticide and fertilizer The Robot use AI model to detect which plant need pesticide and fertilizer In this we mount a camera to get the view of the plant which need help and spr...",
+        "fields": {
+          "element_count": 1,
+          "text_length": 1328,
+          "categories": [
+            "NarrativeText"
+          ]
+        },
+        "entities": {
+          "emails": [
+            "Priyanshujain242004@gmail.com"
+          ],
+          "urls": [],
+          "dates": [],
+          "amounts": []
+        },
+        "source": {
+          "file": "C:\\Users\\ABC\\Downloads\\Resume.pdf",
+          "pages": [
+            1
+          ],
+          "schema": "generic_document"
+        }
+      },
+      "provenance": {
+        "source_file": "C:\\Users\\ABC\\Downloads\\Resume.pdf",
+        "element_ids": [
+          "4ed9f0251dc7b884"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "categories": [
+          "NarrativeText"
+        ],
+        "normalizer": "rules (llm failed)"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "31062832dfdcb5d7",
+      "doc_id": "7d196187f79dd961",
+      "source_file": "C:\\Users\\ABC\\Downloads\\Resume.pdf",
+      "title": "Document",
+      "text": "Priyanshu Jain GAME DEVELOPER Aspiring Game Developer specializing in Unity, with a passion for creating immersive gaming experiences. Enthusiastic about AI and robotics, developing intelligent robotic solutions that solve real-world problems. Priyanshujain242004@gmail.com +918109989621 Linkedin EXPERIENCE Mar 2024-current Research and Development AI Robot The Innovation of Robot The Robot is fully automated to spray pesticide and fertilizer The Robot use AI model to detect which plant need pesticide and fertilizer In this we mount a camera to get the view of the plant which need help and spray pesticide and fertilizer from Tank Jan 2025-Apr2025 Jun 2025-Oct 2025 Game Development JOUTOUNAR It is a Game Designed with my team, it is a 2D game that represent the Norse mythology ANORA It is a Game Designed with my team, It is 3D maze runner and puzzle game JAN 2024-JUL2024 APP Development It is a App based on IOT server to work It is for green house to make thing automated and easy to control It is to measure Temperature ,Humidity, Wind Flow and Water in soil EDUCATION 2023-2027 Bachelor of Technology VIT Bhopal University SKILLS Problem Solving Familiar with Unity Game Engine App Development IOT Integration in App AI Integrated Robot for irrigation INTERESTS Playing Game Curious about new Game mechanics and AI",
+      "metadata": {
+        "element_ids": [
+          "4ed9f0251dc7b884"
+        ],
+        "categories": [
+          "NarrativeText"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_files": [
+          "C:\\Users\\ABC\\Downloads\\Resume.pdf"
+        ],
+        "char_count": 1328
+      }
+    }
+  ]
+}
